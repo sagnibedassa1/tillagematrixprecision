@@ -1,0 +1,7 @@
+{
+  "name": "TillageMatrix.AI - Precision Tillage ",
+  "description": "Cloud-Native Geospatial DSS for Rice-Wheat Rotation, focusing on Tillage feedback loops and GHG forecasting based on LPJmL5.0-tillage models.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
